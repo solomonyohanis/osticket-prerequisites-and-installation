@@ -1,0 +1,1 @@
+# osticket-prerequisites-and-installation
