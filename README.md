@@ -455,5 +455,6 @@ osTicket v1.17.7 is now fully installed and operational on Windows 11 with IIS, 
 | Staff / Admin Control Panel | `http://localhost/osTicket/scp` |
 
 ---
+## Conclusion
+This project demonstrated the full installation of osTicket on Windows 11 using IIS, PHP, and MySQL. Key skills practiced include configuring IIS with CGI, registering PHP via FastCGI, managing MySQL databases with HeidiSQL, deploying a PHP web application to a web server, and configuring Windows NTFS file permissions.
 
-*Project completed: May 29, 2026 | Platform: Windows 11 Enterprise Evaluation (VirtualBox VM)*
